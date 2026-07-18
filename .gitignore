@@ -1,0 +1,36 @@
+._*
+.DS_Store
+.vscode
+.idea
+.git
+.env.local
+var
+vendor
+
+# ==== Secrets ====
+.env
+app/.env
+app/.env.test
+app/.env.local
+app/.symfony.local.yaml
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+# ==== Dependances et build ====
+/vendor/
+/app/vendor/
+/node_modules/
+/app/node_modules/
+/app/var/
+/logs/
+# ==== Documents ====
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.zip
+# ==== Bases locales ====
+/database/
+*.sql
